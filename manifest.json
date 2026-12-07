@@ -9,7 +9,7 @@
     {
       "id": "Mira",
       "label": "Mira",
-      "file": "actors/Mira-61ec8bb45c14.json",
+      "file": "actors/Mira-3d5a76a93ecd.json",
       "layers": 43
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": "FarmerWife",
       "label": "Milena",
-      "file": "actors/FarmerWife-b065b21b5093.json",
+      "file": "actors/FarmerWife-280b601a2bf5.json",
       "layers": 24
     },
     {
@@ -123,7 +123,7 @@
     {
       "id": "Elisa",
       "label": "Elisa",
-      "file": "actors/Elisa-3dae2a03b43b.json",
+      "file": "actors/Elisa-020cd88f5c09.json",
       "layers": 15
     },
     {
@@ -141,13 +141,13 @@
     {
       "id": "Leila",
       "label": "Leila",
-      "file": "actors/Leila-f86a2d3e421b.json",
+      "file": "actors/Leila-e792e0c3d008.json",
       "layers": 26
     },
     {
       "id": "CaveQueen",
       "label": "CaveQueen",
-      "file": "actors/CaveQueen-7cf01ecb002d.json",
+      "file": "actors/CaveQueen-675b04f36343.json",
       "layers": 37
     }
   ],
