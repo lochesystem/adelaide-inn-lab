@@ -1,9 +1,11 @@
 # Adelaide Inn — laboratório visual
 
-Laboratório estático de camadas: roupas e acessórios disponíveis, olhos, boca e exportação PNG/JSON.
+Versão 2: 25 entradas e 336 camadas, carregadas por personagem.
 
-Abra index.html localmente ou use o endereço confirmado nas configurações de GitHub Pages deste repositório.
+Site: https://lochesystem.github.io/adelaide-inn-lab/
 
-CaveQueen usa uma silhueta técnica como base; roupas e rosto usam sprites da build estudada. Na Queen, corpo e vestido integram o mesmo sprite. Conjuntos são seleções manuais, não capturas do jogo.
+Controles de conjuntos, camadas, olhos e boca; restauração e exportação PNG/JSON. Algumas entradas têm corpo e traje integrados. Combinações são seleções manuais, não capturas do jogo.
 
-Este repositório publica somente o laboratório. Não contém a instalação do jogo, arquivos de save ou o estudo completo. Não é um projeto oficial do autor do jogo. A publicação não concede direitos sobre a arte original.
+A versão anterior das Queens está em queens-offline.html.
+
+Este repositório contém somente o laboratório público. Não contém a instalação do jogo, arquivos de save ou o estudo completo. Projeto de estudo não oficial; os direitos sobre a arte original permanecem com os respectivos titulares.

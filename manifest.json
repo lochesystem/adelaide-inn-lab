@@ -1,0 +1,156 @@
+{
+  "actors": [
+    {
+      "id": "Gunther",
+      "label": "Gunther",
+      "file": "actors/Gunther-89d01ff8774e.json",
+      "layers": 21
+    },
+    {
+      "id": "Mira",
+      "label": "Mira",
+      "file": "actors/Mira-61ec8bb45c14.json",
+      "layers": 43
+    },
+    {
+      "id": "Farmer",
+      "label": "Old Farmer",
+      "file": "actors/Farmer-02f331384cb7.json",
+      "layers": 12
+    },
+    {
+      "id": "FarmerWife",
+      "label": "Milena",
+      "file": "actors/FarmerWife-b065b21b5093.json",
+      "layers": 24
+    },
+    {
+      "id": "Trader",
+      "label": "Trader",
+      "file": "actors/Trader-bb10aa00e186.json",
+      "layers": 8
+    },
+    {
+      "id": "Witch",
+      "label": "Witch",
+      "file": "actors/Witch-a3abddfc6666.json",
+      "layers": 19
+    },
+    {
+      "id": "Brat",
+      "label": "Noble Brat",
+      "file": "actors/Brat-9eb9560c0683.json",
+      "layers": 17
+    },
+    {
+      "id": "Orc",
+      "label": "Orc",
+      "file": "actors/Orc-bec12d16627b.json",
+      "layers": 10
+    },
+    {
+      "id": "Priest",
+      "label": "Priest",
+      "file": "actors/Priest-f3952ba770b8.json",
+      "layers": 7
+    },
+    {
+      "id": "Servant",
+      "label": "Servant",
+      "file": "actors/Servant-20e6f9669fc0.json",
+      "layers": 5
+    },
+    {
+      "id": "Stranger",
+      "label": "Stranger",
+      "file": "actors/Stranger-fc80b466dd12.json",
+      "layers": 6
+    },
+    {
+      "id": "Elf",
+      "label": "Elf",
+      "file": "actors/Elf-487800ce9f93.json",
+      "layers": 11
+    },
+    {
+      "id": "Knight",
+      "label": "Knight",
+      "file": "actors/Knight-da29e304f6b3.json",
+      "layers": 10
+    },
+    {
+      "id": "Dwarf",
+      "label": "Dwarf",
+      "file": "actors/Dwarf-285f09f5c2c1.json",
+      "layers": 10
+    },
+    {
+      "id": "Cat",
+      "label": "Cat",
+      "file": "actors/Cat-b375460b0bbb.json",
+      "layers": 15
+    },
+    {
+      "id": "Goblin",
+      "label": "Goblins",
+      "file": "actors/Goblin-d5353df38b98.json",
+      "layers": 11
+    },
+    {
+      "id": "Bard",
+      "label": "Bard",
+      "file": "actors/Bard-b289880b65e3.json",
+      "layers": 13
+    },
+    {
+      "id": "TownCrier",
+      "label": "Town Crier",
+      "file": "actors/TownCrier-7efc6150ac57.json",
+      "layers": 2
+    },
+    {
+      "id": "Queen",
+      "label": "Queen",
+      "file": "actors/Queen-d8f0c1eb0622.json",
+      "layers": 10
+    },
+    {
+      "id": "Quart",
+      "label": "Quart",
+      "file": "actors/Quart-264c1fc48c59.json",
+      "layers": 2
+    },
+    {
+      "id": "Elisa",
+      "label": "Elisa",
+      "file": "actors/Elisa-3dae2a03b43b.json",
+      "layers": 15
+    },
+    {
+      "id": "Knights",
+      "label": "Knights",
+      "file": "actors/Knights-a021793915a6.json",
+      "layers": 1
+    },
+    {
+      "id": "Warden",
+      "label": "Warden",
+      "file": "actors/Warden-1edcbe664e97.json",
+      "layers": 1
+    },
+    {
+      "id": "Leila",
+      "label": "Leila",
+      "file": "actors/Leila-f86a2d3e421b.json",
+      "layers": 26
+    },
+    {
+      "id": "CaveQueen",
+      "label": "CaveQueen",
+      "file": "actors/CaveQueen-7cf01ecb002d.json",
+      "layers": 37
+    }
+  ],
+  "assets_sha256": "9d4bb796532e39788868f8a0f3e3be5b4171f2e6c243baf000eb22c6f2bf961e",
+  "version": 2
+}
